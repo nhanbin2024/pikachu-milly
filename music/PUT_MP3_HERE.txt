@@ -1,0 +1,9 @@
+Bỏ file nhạc MP3 của bạn vào thư mục này.
+
+Tên file được game nhận:
+- pokemon_theme.mp3
+- pokemon_center.mp3
+- pokemon_route.mp3
+- pokemon_battle.mp3
+
+Vì nhạc Pokémon/Pikachu có bản quyền nên project không đính kèm sẵn.

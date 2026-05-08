@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pikachu Deluxe 50 Levels</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game">
+    <aside class="side">
+      <button id="newBtn">NEW</button>
+      <button id="modeBtn">MODE</button>
+      <button id="rankBtn">RANK</button>
+      <button id="shareBtn">SHARE</button>
+
+      <div class="side-gap"></div>
+
+      <button id="hintBtn">HINT</button>
+      <button id="shuffleBtn">MIX</button>
+      <button id="pauseBtn">Ⅱ</button>
+      <button id="exitBtn">EXIT</button>
+      <button id="soundBtn">🔊</button>
+    </aside>
+
+    <main class="main">
+      <header class="hud">
+        <div class="hud-score">✦ <span id="hintText">10</span></div>
+
+        <div class="hud-center">
+          <div class="level-row">
+            <span id="modeText">Classic</span>
+            <strong id="levelText">Level 1/50</strong>
+            <span id="rankText">Rank -</span>
+          </div>
+
+          <div class="time-box">
+            <div id="timeBar"></div>
+          </div>
+        </div>
+
+        <div class="hud-score" id="scoreText">0</div>
+      </header>
+
+      <section class="board-area">
+        <canvas id="lineCanvas"></canvas>
+        <div id="board"></div>
+        <div id="fxLayer"></div>
+      </section>
+    </main>
+  </div>
+
+  <div id="modal" class="modal">
+    <div class="modal-card">
+      <div id="modalIcon" class="modal-icon">🎮</div>
+      <h1 id="modalTitle">Pikachu Deluxe</h1>
+      <p id="modalText">50 màn, combo, boss level, endless mode, nhạc nền và lưu tiến trình.</p>
+      <button id="modalBtn">BẮT ĐẦU</button>
+    </div>
+  </div>
+
+  <audio id="musicPlayer" loop preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
